@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Umma IT Solutions | ERP &amp; Software Solutions in Ethiopia</title>
+    <meta
+      name="description"
+      content="Umma IT Solutions builds websites, online stores and custom software for Ethiopian businesses — from a first storefront to a full Odoo or ERPNext rollout."
+    />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0a0e17" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="/logo.svg" />
+
+    <meta property="og:title" content="Umma IT Solutions" />
+    <meta property="og:description" content="ERP, web and custom software for Ethiopian businesses." />
+    <meta property="og:type" content="website" />
+
+    <link rel="preconnect" href="https://calendly.com" />
+    <link rel="preconnect" href="https://assets.calendly.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap"
+    />
+
+    <script>
+      // Set the theme before first paint so there is no flash.
+      try {
+        const saved = localStorage.getItem('umma-theme')
+        document.documentElement.dataset.theme =
+          saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
