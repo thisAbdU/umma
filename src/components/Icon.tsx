@@ -22,6 +22,7 @@ const PATHS = {
   close: 'M5 5l14 14M19 5L5 19',
   menu: 'M3 6h18M3 12h18M3 18h18',
   check: 'M4 12.5l5.5 5.5L20 7',
+  shield: 'M12 2l9 4v6q0 7-9 10-9-3-9-10V6zM8.5 12l2.5 2.5 4.5-5',
 } as const
 
 export type IconName = keyof typeof PATHS

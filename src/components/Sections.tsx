@@ -1,5 +1,5 @@
 import { useState } from 'preact/hooks'
-import { CATEGORIES, FAQS, INDUSTRIES, SERVICES, type Category, type Offering } from '../data'
+import { CATEGORIES, FAQS, INDUSTRIES, SERVICES, WORK, type Category, type Offering } from '../data'
 import { Card } from './Card'
 import { Icon } from './Icon'
 
@@ -97,9 +97,36 @@ export function Solutions({ onOpen }: { onOpen: (o: Offering) => void }) {
   )
 }
 
+export function Work() {
+  return (
+    <section class="section section--alt" id="work">
+      <div class="shell">
+        <header class="section__head" data-reveal>
+          <Eyebrow>Our work</Eyebrow>
+          <h2>Systems you can open right now</h2>
+          <p class="section__lede">
+            Every link below is a running demo, not a screenshot. Click through and try it.
+          </p>
+        </header>
+
+        <div class="grid grid--3">
+          {WORK.map((w) => (
+            <a key={w.url} class="card" href={w.url} target="_blank" rel="noopener noreferrer" data-reveal>
+              <span class="card__icon"><Icon name={w.icon} size={24} /></span>
+              <h3>{w.title}</h3>
+              <p>{w.blurb}</p>
+              <span class="card__more">Open demo <Icon name="arrow" size={16} /></span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
 export function Faq() {
   return (
-    <section class="section section--alt" id="faq">
+    <section class="section" id="faq">
       <div class="shell faq">
         <header data-reveal>
           <Eyebrow>FAQs</Eyebrow>
@@ -178,6 +205,7 @@ export function Footer({ onOpen, onContact }: { onOpen: (o: Offering) => void; o
           <h3>Company</h3>
           <a href="#home">Home</a>
           <a href="#about">About us</a>
+          <a href="#work">Our work</a>
           <a href="#faq">FAQs</a>
           <button onClick={onContact}>Contact</button>
         </nav>

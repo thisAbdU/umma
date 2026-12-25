@@ -74,6 +74,15 @@ export const OFFERINGS: Offering[] = [
     detail:
       'We plan deployment, data migration, backups and upgrades, and agree on support hours and response times. Our team helps resolve issues remotely or on site.',
   },
+  {
+    id: 'security',
+    kind: 'service',
+    icon: 'shield',
+    title: 'Security & Data Protection',
+    summary: 'Protect accounts, records and backups against ransomware and payment fraud.',
+    detail:
+      'Most incidents start somewhere ordinary: a reused password, an invoice with changed bank details, an unpatched server or a backup nobody ever restored. We set least-privilege roles and two-factor login, patch Odoo, ERPNext and the servers under them on a schedule, encrypt data in transit and at rest, keep an offline backup copy and test a real restore, and leave an audit trail of who changed what. We also train your staff to recognise phishing and payment-change requests, and agree a written recovery plan before it is needed.',
+  },
 
   {
     id: 'small-business-sites',
@@ -210,6 +219,10 @@ export const FAQS = [
     a: 'Yes. We can deploy on your servers or in the cloud. We review connectivity, data location and maintenance responsibilities before recommending a setup.',
   },
   {
+    q: 'How do you keep our systems and data secure?',
+    a: 'Ransomware and third-party supply-chain compromises now account for a large share of business breaches worldwide, and most of them begin with stolen credentials or an unpatched system rather than anything exotic. We work to least-privilege roles, two-factor login, scheduled patching, encrypted and tested backups, and a full audit trail, and you choose whether data stays on your own servers or in the cloud. No provider can promise you will never be targeted; what we commit to is a tested recovery and a named person to call.',
+  },
+  {
     q: 'What should we include in a quote request?',
     a: 'Tell us your industry, number of users, existing tools and the first process you want to improve. Include any deadlines and integrations.',
   },
@@ -263,3 +276,56 @@ export const CONTACT_EMAIL = ''
 
 /** Calendly scheduling link, e.g. https://calendly.com/umma-it/30min — empty falls back to the email form. */
 export const CALENDLY_URL = 'https://calendly.com/meetumma/30min'
+
+export interface Work {
+  title: string
+  url: string
+  icon: IconName
+  blurb: string
+}
+
+/** Live demos only — a dead link costs more trust than an empty section. Verify before adding. */
+export const WORK: Work[] = [
+  {
+    title: 'Construction ERP',
+    url: 'https://contruction-erp-prototype.vercel.app',
+    icon: 'build',
+    blurb:
+      'Follow every site from bill of quantities to final payment: approve progress claims, hold subcontractors to their contracts, raise purchase requests and see cost against budget per project. Runs in English and Arabic.',
+  },
+  {
+    title: 'DineLoop',
+    url: 'https://dineloop-pi.vercel.app',
+    icon: 'food',
+    blurb:
+      'Guests order from the table by scanning a QR code, the kitchen receives each order without a waiter rewriting it, and the owner sees at the end of the day what sold and what guests complained about.',
+  },
+  {
+    title: 'Bright Minds',
+    url: 'https://brightminds-learn-flow.vercel.app',
+    icon: 'school',
+    blurb:
+      'Parents browse programmes, check schedules and enrol their child online instead of calling the office, so staff spend less of the day on the phone.',
+  },
+  {
+    title: 'BIRTU',
+    url: 'https://birtu.vercel.app',
+    icon: 'health',
+    blurb:
+      'A health companion built for Ethiopian users, designed to stay usable on an ordinary phone and a slow connection.',
+  },
+  {
+    title: 'MediTrust',
+    url: 'https://medicprescriptiontrust.vercel.app',
+    icon: 'health',
+    blurb:
+      'A pharmacy can confirm a prescription is genuine and has not already been dispensed before handing over the medicine.',
+  },
+  {
+    title: 'ScholarXiv',
+    url: 'https://sabeel-research-guide.ethiodeploy.com',
+    icon: 'chat',
+    blurb:
+      'Ask questions about a research paper out loud and pick up the next session where the last one stopped.',
+  },
+]

@@ -4,7 +4,7 @@ import { useTheme } from '../lib/theme'
 import { useScrollSpy } from '../lib/useScrollSpy'
 import { Icon } from './Icon'
 
-const SECTIONS = ['home', 'about', 'services', 'solutions', 'faq']
+const SECTIONS = ['home', 'about', 'services', 'solutions', 'work', 'faq']
 
 export function Header({
   onOpen,
@@ -92,6 +92,7 @@ export function Header({
             <a class="nav__link" href="#about" aria-current={active === 'about'}>About</a>
             <Dropdown id="services" label="Services" items={SERVICES} />
             <Dropdown id="solutions" label="Industries" items={INDUSTRIES.slice(0, 8)} all="#solutions" />
+            <a class="nav__link" href="#work" aria-current={active === 'work'}>Work</a>
             <a class="nav__link" href="#faq" aria-current={active === 'faq'}>FAQs</a>
           </nav>
 

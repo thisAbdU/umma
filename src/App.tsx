@@ -7,7 +7,7 @@ import { Hero } from './components/Hero'
 import { Icon } from './components/Icon'
 import { Modal } from './components/Modal'
 import { SearchPanel } from './components/SearchPanel'
-import { About, Cta, Faq, Footer, Services, Solutions } from './components/Sections'
+import { About, Cta, Faq, Footer, Services, Solutions, Work } from './components/Sections'
 
 type Dialog =
   | { kind: 'offering'; offering: Offering }
@@ -52,6 +52,7 @@ export function App() {
         <About />
         <Services onOpen={openOffering} />
         <Solutions onOpen={openOffering} />
+        <Work />
         <Faq />
         <Cta onContact={() => openContact()} />
       </main>
