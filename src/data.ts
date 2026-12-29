@@ -102,7 +102,7 @@ export const OFFERINGS: Offering[] = [
     title: 'Online Stores for Social Sellers',
     summary: 'Turn Instagram, Telegram and TikTok traffic into orders on your own website.',
     detail:
-      'Share a storefront link in your bio. Shoppers choose sizes and colors, see stock, prices in birr, delivery fees and return terms, then order without a long chat. Track pickup, cash on delivery and online payments from one order list.',
+      'Share a storefront link in your bio. Shoppers choose sizes and colors, see stock, prices in your currency, delivery fees and return terms, then order without a long chat. Track pickup, cash on delivery and online payments from one order list.',
   },
   {
     id: 'restaurants',
@@ -152,7 +152,7 @@ export const OFFERINGS: Offering[] = [
     title: 'Payment Reconciliation',
     summary: 'Match cash, bank transfers and mobile money to the right orders.',
     detail:
-      'Import bank or telebirr merchant statements and match references and amounts to sales. Flag duplicates, short payments and missing deposits for review. Direct connections require access from the payment provider.',
+      'Import bank or mobile money merchant statements and match references and amounts to sales. Flag duplicates, short payments and missing deposits for review. Direct connections require access from the payment provider.',
   },
   {
     id: 'field-reporting',
@@ -172,7 +172,7 @@ export const OFFERINGS: Offering[] = [
     title: 'HR & Payroll',
     summary: 'Connect attendance, leave and payroll.',
     detail:
-      'Import biometric attendance records, including ZKTeco logs. Configure Ethiopian payroll, tax and pension rules and review payslips before posting to finance.',
+      'Import biometric attendance records, including ZKTeco logs. Configure local payroll, tax and pension rules and review payslips before posting to finance.',
   },
   {
     id: 'healthcare',
@@ -231,11 +231,11 @@ export const FAQS = [
 export const HERO_SLIDES = [
   {
     title: 'ERP & Software Solutions',
-    copy: 'We build websites, online stores and custom software for Ethiopian businesses, from a first storefront to a full Odoo or ERPNext rollout.',
+    copy: 'We build websites, online stores and custom software for growing businesses, from a first storefront to a full Odoo or ERPNext rollout.',
     // Illustrative figures for the hero dashboard — a product shot, not reported metrics.
     panel: {
       kpis: [
-        { label: 'Revenue', value: 'ETB 1.2M', delta: '+18%' },
+        { label: 'Revenue', value: '$1.2M', delta: '+18%' },
         { label: 'Orders', value: '348', delta: '+9%' },
         { label: 'Uptime', value: '99.9%', delta: '30d' },
       ],
@@ -253,7 +253,7 @@ export const HERO_SLIDES = [
         { label: 'Stock', value: '98%', delta: 'accurate' },
       ],
       bars: [30, 46, 61, 55, 74, 88, 92],
-      rows: ['Finance → Sales', 'Inventory → Purchase', 'Staff trained in Amharic'],
+      rows: ['Finance → Sales', 'Inventory → Purchase', 'Staff trained and signed off'],
     },
   },
   {
@@ -312,7 +312,7 @@ export const WORK: Work[] = [
     url: 'https://birtu.vercel.app',
     icon: 'health',
     blurb:
-      'A health companion built for Ethiopian users, designed to stay usable on an ordinary phone and a slow connection.',
+      'A health companion designed to stay usable on an ordinary phone and a slow connection.',
   },
   {
     title: 'MediTrust',

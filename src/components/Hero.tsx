@@ -25,7 +25,7 @@ export function Hero({ onContact }: { onContact: () => void }) {
       <div class="shell hero__inner">
         <div class="hero__copy">
           <span class="pill">
-            <span class="pill__dot" /> IT solutions for Ethiopian businesses
+            <span class="pill__dot" /> Software engineering for growing businesses
           </span>
 
           <h1 key={i} class="hero__title">
@@ -67,7 +67,7 @@ export function Hero({ onContact }: { onContact: () => void }) {
 
           <dl class="stats">
             <div><dt>Odoo &amp; ERPNext</dt><dd>Both platforms, one team</dd></div>
-            <div><dt>Amharic &amp; English</dt><dd>Training and support</dd></div>
+            <div><dt>Training &amp; handover</dt><dd>Your team runs it after go-live</dd></div>
             <div><dt>Cloud or on-site</dt><dd>You choose where data lives</dd></div>
           </dl>
         </div>

@@ -73,9 +73,9 @@ export function Header({
   return (
     <>
       <div class="ticker">
-        <span><Icon name="map" size={15} /> Addis Ababa, Ethiopia</span>
+        <span><Icon name="shield" size={15} /> Built with care</span>
         <span class="ticker__sep" />
-        <span><Icon name="chat" size={15} /> Support in Amharic &amp; English</span>
+        <span><Icon name="check" size={15} /> Engineered for excellence</span>
       </div>
 
       <header class="nav" data-stuck={stuck}>

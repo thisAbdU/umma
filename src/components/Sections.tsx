@@ -178,7 +178,7 @@ export function Footer({ onOpen, onContact }: { onOpen: (o: Offering) => void; o
             <Mark size={36} />
             <span><Wordmark /><small>IT Solutions</small></span>
           </a>
-          <p>ERP, web and custom software for Ethiopian businesses.</p>
+          <p>ERP, web and custom software for growing businesses.</p>
           <p class="footer__meta">
             <Icon name="map" size={16} /> Addis Ababa, Ethiopia
           </p>
