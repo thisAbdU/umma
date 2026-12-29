@@ -75,7 +75,7 @@ function EmailForm({ service }: { service?: string }) {
     const fields = Object.fromEntries(new FormData(form)) as Record<string, string>
     const topic = fields.service
     const body = encodeURIComponent(
-      `Hello Umma IT Solutions,\n\n${topic}\n${fields.message}\n\n${fields.client}`,
+      `Hello Umritz IT Solutions,\n\n${topic}\n${fields.message}\n\n${fields.client}`,
     )
 
     if (CONTACT_EMAIL) {
@@ -83,7 +83,7 @@ function EmailForm({ service }: { service?: string }) {
     } else {
       const a = document.createElement('a')
       a.href = `data:text/plain;charset=utf-8,${body}`
-      a.download = 'Umma-project-brief.txt'
+      a.download = 'Umritz-project-brief.txt'
       a.click()
     }
     setSent(true)

@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'preact/hooks'
+import { Mark } from './Logo'
 import { HERO_SLIDES } from '../data'
 import { Icon } from './Icon'
 
@@ -87,8 +88,8 @@ function HeroPanel({ slide, index }: { slide: (typeof HERO_SLIDES)[number]; inde
     <div class="panel" key={index} aria-hidden="true">
       <div class="panel__chrome">
         <span class="panel__brand">
-          <img src="/logo.svg" width="20" height="20" alt="" />
-          Umma ERP
+          <Mark size={20} />
+          Umritz ERP
         </span>
         <span class="panel__live"><i />live</span>
       </div>

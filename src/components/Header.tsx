@@ -3,6 +3,7 @@ import { INDUSTRIES, SERVICES, type Offering } from '../data'
 import { useTheme } from '../lib/theme'
 import { useScrollSpy } from '../lib/useScrollSpy'
 import { Icon } from './Icon'
+import { Mark, Wordmark } from './Logo'
 
 const SECTIONS = ['home', 'about', 'services', 'solutions', 'work', 'faq']
 
@@ -80,9 +81,9 @@ export function Header({
       <header class="nav" data-stuck={stuck}>
         <div class="nav__inner">
           <a class="brand" href="#home">
-            <img src="/logo.svg" width="38" height="38" alt="" />
+            <Mark size={38} />
             <span>
-              Umma
+              <Wordmark />
               <small>IT Solutions</small>
             </span>
           </a>

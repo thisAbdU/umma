@@ -2,6 +2,7 @@ import { useState } from 'preact/hooks'
 import { CATEGORIES, FAQS, INDUSTRIES, SERVICES, WORK, type Category, type Offering } from '../data'
 import { Card } from './Card'
 import { Icon } from './Icon'
+import { Mark, Wordmark } from './Logo'
 
 function Eyebrow({ children }: { children: string }) {
   return <span class="eyebrow">{children}</span>
@@ -23,7 +24,7 @@ export function About() {
         </figure>
 
         <div data-reveal>
-          <Eyebrow>About Umma</Eyebrow>
+          <Eyebrow>About Umritz</Eyebrow>
           <h2>One system for your whole team</h2>
           <p>
             When sales, inventory and finance keep separate records, even a simple order can mean entering the same
@@ -174,8 +175,8 @@ export function Footer({ onOpen, onContact }: { onOpen: (o: Offering) => void; o
       <div class="shell footer__grid">
         <div class="footer__brand">
           <a class="brand brand--light" href="#home">
-            <img src="/logo.svg" width="36" height="36" alt="" />
-            <span>Umma<small>IT Solutions</small></span>
+            <Mark size={36} />
+            <span><Wordmark /><small>IT Solutions</small></span>
           </a>
           <p>ERP, web and custom software for Ethiopian businesses.</p>
           <p class="footer__meta">
@@ -212,7 +213,7 @@ export function Footer({ onOpen, onContact }: { onOpen: (o: Offering) => void; o
       </div>
 
       <div class="shell footer__end">
-        <span>© {new Date().getFullYear()} Umma IT Solutions</span>
+        <span>© {new Date().getFullYear()} Umritz IT Solutions</span>
         <a href="#home">Back to top ↑</a>
       </div>
     </footer>

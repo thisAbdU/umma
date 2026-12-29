@@ -1,4 +1,4 @@
-# Umma IT Solutions — marketing site
+# Umritz IT Solutions — marketing site
 
 Single-page site built with **Vite + Preact + TypeScript**. No UI framework, no CSS
 framework: the design system lives in `src/styles.css` as custom properties with a
@@ -16,6 +16,10 @@ npm run preview  # serve the built bundle
 ```
 index.html              entry; sets the theme before first paint (no flash)
 public/                 static assets served at /
+  favicon.svg           brand symbol, cropped square
+  apple-touch-icon.png  180px home-screen icon
+  brand/                logo kit — lockup (currentColor / light / dark / mono),
+                        standalone symbol, wordmark-only
 src/
   main.tsx              mount point
   App.tsx               page composition + dialog state
@@ -25,6 +29,7 @@ src/
     Header.tsx          sticky nav, mega-dropdowns, mobile drawer, theme toggle
     Hero.tsx            rotating headline + live ERP dashboard panel
     Sections.tsx        About / Services / Industries / FAQ / CTA / Footer
+    Logo.tsx            brand symbol + wordmark as inline SVG (follows the theme)
     Card.tsx  Icon.tsx  Modal.tsx  ContactForm.tsx  SearchPanel.tsx
   lib/
     theme.ts            persisted light/dark

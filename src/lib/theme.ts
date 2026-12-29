@@ -2,7 +2,7 @@ import { useEffect, useState } from 'preact/hooks'
 
 export type Theme = 'light' | 'dark'
 
-const KEY = 'umma-theme'
+const KEY = 'umritz-theme'
 
 export const storedTheme = (): Theme | null =>
   localStorage.getItem(KEY) === 'dark' ? 'dark' : localStorage.getItem(KEY) === 'light' ? 'light' : null

@@ -1,5 +1,5 @@
 /* ---------------------------------------------------------------------------
-   Umma IT Solutions — design tokens + components.
+   Umritz IT Solutions — design tokens + components.
    Light/dark via [data-theme] on <html>; everything below reads from tokens.
 --------------------------------------------------------------------------- */
 
@@ -270,13 +270,17 @@ p { text-wrap: pretty; }
 .brand {
   display: flex;
   align-items: center;
-  gap: 0.6rem;
+  gap: 0.7rem;
   margin-right: auto;
-  font-size: 1.375rem;
-  font-weight: 700;
-  letter-spacing: -0.04em;
   line-height: 1;
 }
+/* The wordmark is drawn, so its height — not a font size — sets the brand scale. */
+.logo__wordmark {
+  display: block;
+  height: 17px;
+  width: auto;
+}
+.logo__symbol { display: block; flex: none; }
 .brand small {
   display: block;
   font-size: 0.5625rem;
@@ -284,7 +288,13 @@ p { text-wrap: pretty; }
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--muted);
-  margin-top: 3px;
+  margin-top: 5px;
+}
+
+@media (max-width: 560px) {
+  .brand { gap: 0.55rem; }
+  .logo__wordmark { height: 15px; }
+  .brand .logo__symbol { width: 32px; height: 32px; }
 }
 
 .nav__links { display: flex; align-items: center; gap: 0.25rem; }
